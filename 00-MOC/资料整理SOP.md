@@ -1,7 +1,7 @@
 ---
 type: workflow
 created: "2026-10-28"
-updated: "2026-10-28"
+updated: "2026-12-07"
 tags: [knowledge-management, workflow]
 ---
 
@@ -49,6 +49,8 @@ tags: [knowledge-management, workflow]
 ```
 
 AI 根据笔记目的选择项目模板、确定文件名与目录并直接写入。多篇材料不自动等于 comparison；没有特定偏好时，让 AI 自行选择即可。模板与目录的对应规则见 [skill 的“选择模板和目标目录”](../.agents/skills/literature-notes/SKILL.md#2-选择模板和目标目录)。
+
+以某款软件、库或框架为主题时，笔记归入 `03-Permanent-Notes/Tools/`，可按工具名称查找。例如，CrewAI 的组件、配置和用法归入工具笔记，通用的多智能体协作原理归入概念笔记。[工具笔记模板](../99-Templates/03e-tool-note-template.md) · [CrewAI 归档示例](../03-Permanent-Notes/Tools/ai-crewai.md)
 
 ## 3. 查看与修订
 
